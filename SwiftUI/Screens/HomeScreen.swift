@@ -32,11 +32,11 @@ struct HomeScreen: View {
                     Label("Modules", systemImage: "books.vertical")
                 }
             #if os(iOS)
-            AboutScreen()
-                .tag(HomeRoute.about)
-                .tabItem {
-                    Label("About", systemImage: "info")
-                }
+//            AboutScreen()
+//                .tag(HomeRoute.about)
+//                .tabItem {
+//                    Label("About", systemImage: "info")
+//                }
             #endif
         }
         .accentColor(Color("brandPrimary"))
