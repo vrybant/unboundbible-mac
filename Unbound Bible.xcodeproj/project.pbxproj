@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 60;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -32,7 +32,6 @@
 		E74040F21ED5A40F00F96C48 /* CopyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E74040F11ED5A40F00F96C48 /* CopyView.swift */; };
 		E75025CE2A28EB0300B86471 /* BooksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E75025CD2A28EB0300B86471 /* BooksView.swift */; };
 		E75178102E561761004FD284 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E751780F2E561761004FD284 /* Metal.framework */; };
-		E75525952051334A00BDD425 /* bibles in Resources */ = {isa = PBXBuildFile; fileRef = E75525942051334A00BDD425 /* bibles */; };
 		E75661102B56CF620079F2F2 /* SearchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E756610F2B56CF610079F2F2 /* SearchScreen.swift */; };
 		E756E0F8267BC22A005494A6 /* ShelfView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E756E0F7267BC22A005494A6 /* ShelfView.swift */; };
 		E76499FC2A012E7D009B6B63 /* String.swift in Sources */ = {isa = PBXBuildFile; fileRef = E76499FB2A012E7D009B6B63 /* String.swift */; };
@@ -84,7 +83,6 @@
 		E7EA07A62A3B4F840079BCD8 /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = E76499FD2A012EEC009B6B63 /* Colors.swift */; };
 		E7EA07A72A3B4F840079BCD8 /* Int.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7649A052A0131C2009B6B63 /* Int.swift */; };
 		E7EA07A82A3B4F840079BCD8 /* String.swift in Sources */ = {isa = PBXBuildFile; fileRef = E76499FB2A012E7D009B6B63 /* String.swift */; };
-		E7EA07A92A3B79010079BCD8 /* bibles in Resources */ = {isa = PBXBuildFile; fileRef = E75525942051334A00BDD425 /* bibles */; };
 		E7EA07AA2A3B79070079BCD8 /* titles in Resources */ = {isa = PBXBuildFile; fileRef = E7228FB5205142AE00C78C3C /* titles */; };
 		E7F04B812B14F1EA00F3AD4D /* ShelfView.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E7F04B7F2B14F1EA00F3AD4D /* ShelfView.storyboard */; };
 		E7F04B932B14F8B800F3AD4D /* LibraryView.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E7F04B912B14F8B800F3AD4D /* LibraryView.storyboard */; };
@@ -136,7 +134,6 @@
 		E75025CD2A28EB0300B86471 /* BooksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BooksView.swift; sourceTree = "<group>"; };
 		E751780F2E561761004FD284 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
 		E7522CC8214AAD2900EB8788 /* macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = macOS.entitlements; sourceTree = "<group>"; };
-		E75525942051334A00BDD425 /* bibles */ = {isa = PBXFileReference; lastKnownFileType = folder; path = bibles; sourceTree = "<group>"; };
 		E756610F2B56CF610079F2F2 /* SearchScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchScreen.swift; sourceTree = "<group>"; };
 		E756E0F7267BC22A005494A6 /* ShelfView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ShelfView.swift; sourceTree = "<group>"; };
 		E76499FB2A012E7D009B6B63 /* String.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = String.swift; sourceTree = "<group>"; };
@@ -183,6 +180,11 @@
 		E7FABB9C21D938F7006B6267 /* Dictionary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dictionary.swift; sourceTree = "<group>"; };
 		E7FE64392B5801C30074F30A /* BibleModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E71AB43530D1DCD50073EE9A /* Resources */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (bibles, ); path = Resources; sourceTree = "<group>"; };
+		E71AB43630D1DD1D0073EE9A /* Resources */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (bibles, ); path = Resources; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		CE2F17EA1D33C31800BA91A6 /* Frameworks */ = {
@@ -232,6 +234,7 @@
 		CE2F17EF1D33C31800BA91A6 /* macOS */ = {
 			isa = PBXGroup;
 			children = (
+				E71AB43530D1DCD50073EE9A /* Resources */,
 				E7F2F3272B10E19C00EE6EF5 /* Storyboards */,
 				E7D005AC29FFA94500F0B19A /* Controllers */,
 				E7D005AD29FFAB3700F0B19A /* Views */,
@@ -252,6 +255,7 @@
 		E71E2CB12A12647900136566 /* SwiftUI */ = {
 			isa = PBXGroup;
 			children = (
+				E71AB43630D1DD1D0073EE9A /* Resources */,
 				E72425D42A179B2C00531EA0 /* Models */,
 				E785C5192B8893B10046F83F /* Screens */,
 				E72425D52A179B7C00531EA0 /* Views */,
@@ -379,7 +383,6 @@
 		E7E4F91C2B504239000FB62D /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				E75525942051334A00BDD425 /* bibles */,
 				E7228FB5205142AE00C78C3C /* titles */,
 				E722F3413062E35B006AF496 /* Localizable.xcstrings */,
 			);
@@ -414,6 +417,9 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				E71AB43530D1DCD50073EE9A /* Resources */,
+			);
 			name = macOS;
 			packageProductDependencies = (
 				E77D230F29FC25040025C4C1 /* GRDB */,
@@ -433,6 +439,9 @@
 			buildRules = (
 			);
 			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				E71AB43630D1DD1D0073EE9A /* Resources */,
 			);
 			name = SwiftUI;
 			packageProductDependencies = (
@@ -507,7 +516,6 @@
 				E722F3493062E35C006AF496 /* InfoPlist.xcstrings in Resources */,
 				CE2F17F51D33C31800BA91A6 /* Assets.xcassets in Resources */,
 				CE2F17F81D33C31800BA91A6 /* Main.storyboard in Resources */,
-				E75525952051334A00BDD425 /* bibles in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -518,7 +526,6 @@
 				E71E2CBA2A12647A00136566 /* Preview Assets.xcassets in Resources */,
 				E722F34B3062E49F006AF496 /* Localizable.xcstrings in Resources */,
 				E71E2CB72A12647A00136566 /* Assets.xcassets in Resources */,
-				E7EA07A92A3B79010079BCD8 /* bibles in Resources */,
 				E7EA07AA2A3B79070079BCD8 /* titles in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
