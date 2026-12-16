@@ -54,7 +54,7 @@ public struct BibleScreen: View {
                                 copyToPasteboard(parse(verses))
                                 selection = nil
                             }
-                            Button("Закладка") {
+                            Button("Bookmark") {
                                 if let bookmark = selection {
                                     bookmarksModel.content.append(bookmark)
                                 }

@@ -24,7 +24,7 @@ struct ChaptersView: View {
         let chapters = 1...chaptersCount
         
         List(chapters, id: \.self, selection: $selection) { item in
-            Text("Глава \(item)")
+            Text("Chapter \(item)")
                 .id(item)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .contentShape(Rectangle())
