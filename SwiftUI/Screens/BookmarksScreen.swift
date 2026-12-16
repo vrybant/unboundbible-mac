@@ -41,14 +41,14 @@ struct BookmarksScreen: View {
                 #endif
             }
         }
-        .alert("Удалить все закладки?", isPresented: $showAlert) {
-            Button("Удалить", role: .destructive) {
+        .alert("Delete all bookmarks?", isPresented: $showAlert) {
+            Button("Delete", role: .destructive) {
                 bookmarksModel.content.removeAll()
             }
-            Button("Отмена", role: .cancel) {
+            Button("Cancel", role: .cancel) {
             }
         } message: {
-            Text("Это действие нельзя отменить.")
+            Text("This action cannot be undone.")
         }
     }
 

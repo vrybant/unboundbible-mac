@@ -60,7 +60,7 @@ public struct BibleScreen: View {
                                 }
                                 selection = nil
                             }
-                            Button("Отмена", role: .cancel) {
+                            Button("Cancel", role: .cancel) {
                                 selection = nil
                             }
                         })
