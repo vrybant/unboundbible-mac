@@ -19,28 +19,32 @@ struct HomeScreen: View {
             SearchScreen()
                 .tag(HomeRoute.search)
                 .tabItem {
-                    Label("Search", systemImage: "magnifyingglass")
+                    Image(systemName: "magnifyingglass")
+                    Text("Search")
                 }
             BookmarksScreen()
                 .tag(HomeRoute.bookmarks)
                 .tabItem {
-                    Label("Bookmarks", systemImage: "bookmark")
+                    Image(systemName: "bookmark")
+                    Text("Bookmarks")
                 }
             ShelfScreen()
                 .tag(HomeRoute.shelf)
                 .tabItem {
-                    Label("Modules", systemImage: "books.vertical")
+                    Image(systemName: "books.vertical")
+                    Text("Modules")
                 }
             #if os(iOS)
 //            AboutScreen()
 //                .tag(HomeRoute.about)
 //                .tabItem {
-//                    Label("About", systemImage: "info")
+//                    Image(systemName: "info")
+//                    Text("About")
 //                }
             #endif
         }
         .tabBarMinimizeBehavior(.onScrollDown)
-        .accentColor(Color("brandPrimary"))
+//      .accentColor(Color("brandPrimary"))
     }
 }
 
