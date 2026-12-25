@@ -20,6 +20,10 @@ public struct BibleScreen: View {
         currBible.verseToString(currVerse, cutted: false) ?? ""
     }
 
+    var firstID: RowData? {
+        content.first
+    }
+    
     var currID: Int? {
         content.first { $0.number == currVerse.number }?.number
     }
@@ -72,8 +76,12 @@ public struct BibleScreen: View {
                             let dx = value.translation.width
                             let dy = value.translation.height
 
-                            // Определяем горизонтальный свайп
+                            // Detecting a horizontal swipe
                             guard abs(dx) > abs(dy) else { return }
+
+                            if let id = content.first {
+                                proxy.scrollTo(id, anchor: .top)
+                            }
 
                             if dx < -50 {
                                 currBible.nextChapter(verse: &currVerse)
