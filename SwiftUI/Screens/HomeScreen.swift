@@ -43,7 +43,7 @@ struct HomeScreen: View {
 //                }
             #endif
         }
-        .tabBarMinimizeBehavior(.onScrollDown)
+//      .tabBarMinimizeBehavior(.onScrollDown)
 //      .accentColor(Color("brandPrimary"))
     }
 }

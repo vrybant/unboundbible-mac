@@ -12,6 +12,10 @@ public struct BibleScreen: View {
     @State var showAlert = false
     @State var selection: RowData? = nil
     
+    var device: UIUserInterfaceIdiom {
+        UIDevice.current.userInterfaceIdiom
+    }
+    
     var title: String {
         currBible.verseToString(currVerse, cutted: true) ?? ""
     }
@@ -20,12 +24,8 @@ public struct BibleScreen: View {
         currBible.verseToString(currVerse, cutted: false) ?? ""
     }
 
-    var firstID: RowData? {
-        content.first
-    }
-    
-    var currID: Int? {
-        content.first { $0.number == currVerse.number }?.number
+    var currID: RowData? {
+        content.first { $0.number == currVerse.number }
     }
     
     func update() {
@@ -60,7 +60,7 @@ public struct BibleScreen: View {
                             }
                             Button("Bookmark") {
                                 if let bookmark = selection {
-                                    bookmarksModel.content.append(bookmark)
+                                    bookmarksModel.content.insert(bookmark, at: 0)
                                 }
                                 selection = nil
                             }
@@ -94,12 +94,14 @@ public struct BibleScreen: View {
                 )
                 .onAppear {
                     update()
-
-                    if let cid = currID {
-                        Task { @MainActor in
-                            await Task.yield()
-                            withAnimation {
-                                proxy.scrollTo(cid, anchor: .center)
+                    
+                    if device == .phone {
+                        if let id = currID {
+                            Task { @MainActor in
+                                await Task.yield()
+                                withAnimation {
+                                    proxy.scrollTo(id, anchor: .center)
+                                }
                             }
                         }
                     }
